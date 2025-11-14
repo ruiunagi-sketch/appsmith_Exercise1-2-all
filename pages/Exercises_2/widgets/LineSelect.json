@@ -1,0 +1,65 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 14,
+  "boxShadow": "none",
+  "defaultOptionValue": "\"0310\"",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onDropdownClose"
+    }
+  ],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "u0dyslqcz6",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "StaticLines",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Note: The Line Selection is not functional in this version",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 35,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 16,
+  "mobileTopRow": 28,
+  "needsErrorInfo": false,
+  "onDropdownClose": "{{js_2_getStationsToJson.getStation();}}",
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 13.03125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 17,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"label\": \"SMD-TR\",\n    \"value\": \"0310\"\n  },\n  {\n    \"label\": \"Test-PM\",\n    \"value\": \"0320\"\n  },\n  {\n    \"label\": \"Batch-Board-PM\",\n    \"value\": \"0330\"\n  },\n  {\n    \"label\": \"Batch-Assembly-TR\",\n    \"value\": \"0331\"\n  },\n  {\n    \"label\": \"Compact-PM\",\n    \"value\": \"0390\"\n  }\n]",
+  "topRow": 8,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "80xsr9915k",
+  "widgetName": "LineSelect"
+}

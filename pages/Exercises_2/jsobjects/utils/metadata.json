@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "69148f159397a0323346fa15_a0e87856-409e-43c4-b9e5-2a20dfdd0eed",
+  "id": "Exercises_2_utils",
+  "unpublishedCollection": {
+    "name": "utils",
+    "pageId": "Exercises_2",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "69148f159397a0323346fa15_d2d995b6-24ca-4e88-b4e1-b9500fe0063e",
+  "id": "Exercises_2a_lgp_scripts",
+  "unpublishedCollection": {
+    "name": "lgp_scripts",
+    "pageId": "Exercises_2a",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "valuesArray",
+        "value": "[\"100229\", \"USB-Board 20 GB\", \"0\", \"F\", \"10000\", \"0\", \"101006_2\", \"USB-Board 32 GB (APS)\", \"0\", \"F\", \"120\", \"0\", \"101636\", \"USB-Board 32 GB\", \"1490014802274\", \"S\", \"30\", \"0\", \"101634\", \"USB-Board 64 GB\", \"0\", \"F\", \"40\", \"0\", \"100228\", \"USB-Board 10 GB\", \"1372497581130\", \"S\", \"10000\", \"0\"]"
+      },
+      {
+        "name": "keyArray",
+        "value": "[\"WORKORDER_NUMBER\", \"WORKORDER_DESC\", \"WORKORDER_START_DATE\", \"WORKORDER_STATE\", \"QUANTITY\", \"PROCESS_LAYER\"]"
+      },
+      {
+        "name": "objectArray",
+        "value": "[{\n  \"WORKORDER_NUMBER\": \"101006_1\",\n  \"WORKORDER_DESC\": \"USB-Board 32 GB (APS)\",\n  \"WORKORDER_START_DATE\": \"0\",\n  \"WORKORDER_STATE\": \"F\",\n  \"QUANTITY\": \"120\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"100482\",\n  \"WORKORDER_DESC\": \"USB-Board 20 GB (F)\",\n  \"WORKORDER_START_DATE\": \"1384789294871\",\n  \"WORKORDER_STATE\": \"S\",\n  \"QUANTITY\": \"40\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"100646\",\n  \"WORKORDER_DESC\": \"Board 330 Watt (SimulationClient)\",\n  \"WORKORDER_START_DATE\": \"1417504936585\",\n  \"WORKORDER_STATE\": \"S\",\n  \"QUANTITY\": \"100000\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"101005\",\n  \"WORKORDER_DESC\": \"USB-Board 32 GB (APS)\",\n  \"WORKORDER_START_DATE\": \"0\",\n  \"WORKORDER_STATE\": \"F\",\n  \"QUANTITY\": \"240\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"101634\",\n  \"WORKORDER_DESC\": \"USB-Board 64 GB\",\n  \"WORKORDER_START_DATE\": \"0\",\n  \"WORKORDER_STATE\": \"F\",\n  \"QUANTITY\": \"40\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"100170\",\n  \"WORKORDER_DESC\": \"Power Supply compact 330 Watt\",\n  \"WORKORDER_START_DATE\": \"1358166497227\",\n  \"WORKORDER_STATE\": \"S\",\n  \"QUANTITY\": \"10000\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"100220\",\n  \"WORKORDER_DESC\": \"Board 330 Watt\",\n  \"WORKORDER_START_DATE\": \"1372591201181\",\n  \"WORKORDER_STATE\": \"S\",\n  \"QUANTITY\": \"10000\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"100222\",\n  \"WORKORDER_DESC\": \"Board 480 Watt\",\n  \"WORKORDER_START_DATE\": \"0\",\n  \"WORKORDER_STATE\": \"F\",\n  \"QUANTITY\": \"10000\",\n  \"PROCESS_LAYER\": \"0\"\n}, {\n  \"WORKORDER_NUMBER\": \"101635\",\n  \"WORKORDER_DESC\": \"USB-Board 16 GB\",\n  \"WORKORDER_START_DATE\": \"1490014802274\",\n  \"WORKORDER_STATE\": \"S\",\n  \"QUANTITY\": \"30\",\n  \"PROCESS_LAYER\": \"0\"\n}]"
+      },
+      {
+        "name": "ObjectsByKeyExample",
+        "value": "{\n  \"WORKORDER_NUMBER\": [\"101006_1\", \"100482\", \"100646\", \"101005\", \"101634\", \"100170\", \"100220\", \"100222\", \"101635\"],\n  \"WORKORDER_DESC\": [\"USB-Board 32 GB (APS)\", \"USB-Board 20 GB (F)\", \"Board 330 Watt (SimulationClient)\", \"USB-Board 32 GB (APS)\", \"USB-Board 64 GB\", \"Power Supply compact 330 Watt\", \"Board 330 Watt\", \"Board 480 Watt\", \"USB-Board 16 GB\"],\n  \"WORKORDER_START_DATE\": [\"0\", \"1384789294871\", \"1417504936585\", \"0\", \"0\", \"1358166497227\", \"1372591201181\", \"0\", \"1490014802274\"],\n  \"WORKORDER_STATE\": [\"F\", \"S\", \"S\", \"F\", \"F\", \"S\", \"S\", \"F\", \"S\"]\n}"
+      }
+    ]
+  }
+}

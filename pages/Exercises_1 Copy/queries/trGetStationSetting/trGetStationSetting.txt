@@ -1,0 +1,5 @@
+{"sessionContext": {{imsapi_SessionLogin.data.result.sessionContext}}
+	,
+		"stationNumber":{{inputStationNumber.text}},
+		"stationSettingResultKeys":["WORKORDER_NUMBER", "WORKORDER_DESC","PART_DESC", "PART_NUMBER", "PROCESS_LAYER"]
+}

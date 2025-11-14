@@ -1,0 +1,69 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 22,
+  "boxShadow": "none",
+  "defaultOptionValue": "\"03130010\"",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onDropdownClose"
+    },
+    {
+      "key": "onOptionChange"
+    }
+  ],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "u0dyslqcz6",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "StaticStations",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Stations are hard codes in this first version of the client",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 95,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 15,
+  "mobileTopRow": 88,
+  "needsErrorInfo": false,
+  "onDropdownClose": "{{js_3_getworkorderToJson.getWorkorder();}}",
+  "onOptionChange": "{{js_3_getworkorderToJson.getWorkorder();}}",
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 13.03125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 16,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"label\": \"Barcode Label Applicator\",\n    \"value\": \"03110010\"\n  },\n  {\n    \"label\": \"Solder Paste Screen Printer\",\n    \"value\": \"03120010\"\n  },\n  {\n    \"label\": \"Solder Paste Inspection\",\n    \"value\": \"03130010\"\n  },\n  {\n    \"label\": \"SMD Pick & Place 1\",\n    \"value\": \"03140010\"\n  },\n  {\n    \"label\": \"SMD Pick & Place 2\",\n    \"value\": \"03140020\"\n  },\n  {\n    \"label\": \"AOI SMD\",\n    \"value\": \"03150010\"\n  },\n  {\n    \"label\": \"AOI SMD Verification\",\n    \"value\": \"03150020\"\n  },\n  {\n    \"label\": \"Reflow Soldering\",\n    \"value\": \"03160010\"\n  },\n  {\n    \"label\": \"AOI Reflow\",\n    \"value\": \"03170010\"\n  },\n  {\n    \"label\": \"AOI Reflow Verification\",\n    \"value\": \"03170020\"\n  },\n\t {\n    \"label\": \"Inline Depaneling\",\n    \"value\": \"03210010\"\n  },\n  {\n    \"label\": \"ICT 1\",\n    \"value\": \"03220010\"\n  },\n  {\n    \"label\": \"Final Mounting 1\",\n    \"value\": \"03230010\"\n  },\n  {\n    \"label\": \"Final Mounting 2\",\n    \"value\": \"03230020\"\n  },\n  {\n    \"label\": \"EOL\",\n    \"value\": \"03240010\"\n  },\n  {\n    \"label\": \"Shipping Station\",\n    \"value\": \"03250010\"\n  }\n]",
+  "topRow": 14,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "nj6j4eimsb",
+  "widgetName": "StationSelect"
+}

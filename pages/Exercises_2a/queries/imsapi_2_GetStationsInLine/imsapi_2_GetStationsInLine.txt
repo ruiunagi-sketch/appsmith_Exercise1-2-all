@@ -1,0 +1,11 @@
+{
+	"sessionContext":{{imsapi_0_login.data.result.sessionContext}},
+	"stationNumber":{{appsmith.store.STATION_LOGIN}},//"03110010"
+	"machineAssetStructureFilter": [
+		{"key": "FUNC_MODE", value : "1"}, //(line definition): query of the  site-specific information for lines and stations.
+		{"key": "DISSOLVING_LEVEL", value : "1"},//0 = only the data of the underlying level, 1 = all data down to the lowest level
+		{"key": "LINE_NUMBER",  value : {{LineSelect.selectedOptionValue}}}
+		 ],
+		 "machineAssetStructureResultKeys": ["STATION_NUMBER", "STATION_DESC"]
+
+}

@@ -1,0 +1,11 @@
+{
+"sessionContext":{{imsapi_SessionLogin.data.result.sessionContext}},
+	"stationNumber": {{inputStationNumber.text}},
+	//stationNumber:"03110010",
+	"workorderFilter": [
+        {"key": "WORKORDER_STATE", "value": "F;S"},
+        {"key": "WORKORDER_TYPE", "value": "F"}
+       // ,{"key": "WORKSTEP_STATE", "value": "P;R;S;B"}
+    ], 
+    "workorderResultKeys": ["WORKORDER_NUMBER", "WORKORDER_DESC", "WORKORDER_START_DATE", "WORKORDER_STATE", "QUANTITY", "PROCESS_LAYER"]
+}

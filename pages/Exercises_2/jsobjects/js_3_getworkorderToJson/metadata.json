@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "69148f159397a0323346fa15_b44efd35-a6ab-40df-b125-d1ec6371fa90",
+  "id": "Exercises_2_js_3_getworkorderToJson",
+  "unpublishedCollection": {
+    "name": "js_3_getworkorderToJson",
+    "pageId": "Exercises_2",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "workorderResultKeys",
+        "value": "[\"WORKORDER_NUMBER\", \"WORKORDER_DESC\", \"WORKORDER_START_DATE\", \"WORKORDER_STATE\", \"QUANTITY\", \"PROCESS_LAYER\"]"
+      }
+    ]
+  }
+}

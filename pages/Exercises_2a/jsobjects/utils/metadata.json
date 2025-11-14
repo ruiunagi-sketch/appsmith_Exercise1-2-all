@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "69148f159397a0323346fa15_5758f63d-2159-49dd-bae7-1c21d32f85ed",
+  "id": "Exercises_2a_utils",
+  "unpublishedCollection": {
+    "name": "utils",
+    "pageId": "Exercises_2a",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      },
+      {
+        "name": "valuesArray",
+        "value": "[\"100229\", \"USB-Board 20 GB\", \"0\", \"F\", \"10000\", \"0\", \"101006_2\", \"USB-Board 32 GB (APS)\", \"0\", \"F\", \"120\", \"0\", \"101636\", \"USB-Board 32 GB\", \"1490014802274\", \"S\", \"30\", \"0\", \"101634\", \"USB-Board 64 GB\", \"0\", \"F\", \"40\", \"0\", \"100228\", \"USB-Board 10 GB\", \"1372497581130\", \"S\", \"10000\", \"0\"]"
+      },
+      {
+        "name": "keyArray",
+        "value": "[\"WORKORDER_NUMBER\", \"WORKORDER_DESC\", \"WORKORDER_START_DATE\", \"WORKORDER_STATE\", \"QUANTITY\", \"PROCESS_LAYER\"]"
+      }
+    ]
+  }
+}

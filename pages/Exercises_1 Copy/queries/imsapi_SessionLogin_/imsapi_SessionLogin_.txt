@@ -1,0 +1,10 @@
+{"sessionValidationStruct":{
+"stationNumber":"03110010",
+"stationPassword":"",
+"user":"",
+"password":"",
+"client":"01",
+"registrationType":"S",
+"systemIdentifier":"appsmith"
+}
+}

@@ -1,0 +1,9 @@
+{"sessionContext":{
+          "sessionId": {{imsapi_SessionLogin_.data.result.sessionContext.sessionId}},
+          "persId": {{imsapi_SessionLogin_.data.result.sessionContext.persId}}, 
+          "locale": 'de' // Set locale to 'de'
+        },
+		"errorCode":{{InputErrorString.text}}
+     //"errorCode":-5
+}
+

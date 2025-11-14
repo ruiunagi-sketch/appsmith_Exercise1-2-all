@@ -1,0 +1,6 @@
+{"sessionContext": {{imsapi_SessionLogin.data.result.sessionContext}},
+	"stationNumber": "03110010",
+		"workOrderNumber":{{InputWOModal2.text}},
+		"partNumber":"-1",
+		"numberOfRecords":10
+}

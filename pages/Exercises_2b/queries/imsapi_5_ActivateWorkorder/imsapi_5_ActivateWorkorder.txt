@@ -1,0 +1,10 @@
+{
+	"sessionContext":{{imsapi_0_login.data.result.sessionContext}},
+
+	"stationNumber": {{StationSelect.selectedOptionValue}},
+	"workOrderNumber": {{Table1.triggeredRow.WORKORDER_NUMBER}},
+	"serialNumber": -1,
+	"serialNumberPos": -1,
+	"processLayer":{{Table1.triggeredRow.PROCESS_LAYER}}, 
+	"flag": 1
+}

@@ -1,0 +1,10 @@
+{"sessionValidationStruct":{
+"stationNumber":{{appsmith.store.STATION_LOGIN}},
+"stationPassword":"",
+"user":"",
+"password":"",
+"client":"01",
+"registrationType":"S",
+"systemIdentifier":"postmantest"
+}
+}

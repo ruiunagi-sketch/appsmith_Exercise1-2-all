@@ -1,0 +1,77 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 79,
+  "boxShadow": "none",
+  "defaultOptionValue": "2",
+  "displayName": "Select",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "onOptionChange"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onOptionChange"
+    }
+  ],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.bd99caba5853ad71e4b3d8daffacb3a2.svg",
+  "isDeprecated": false,
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": "{{\nFilterforLayerswitch.isSwitchedOn \n}}",
+  "key": "0tol30c2i7",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelStyle": "BOLD",
+  "labelText": "",
+  "labelTextColor": "#003254",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 15,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onOptionChange": "{{\njs_filterlayer_json.filterSelection()\n}}",
+  "optionLabel": "label",
+  "optionValue": "value",
+  "originalBottomRow": 25,
+  "originalTopRow": 21,
+  "parentColumnSpace": 15.59375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select Layer for filtering!",
+  "renderMode": "CANVAS",
+  "rightColumn": 32,
+  "searchTags": [
+    "dropdown"
+  ],
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"label\": \"Top\",\n    \"value\": \"0\"\n  },\n\t{\n    \"label\": \"Bottom\",\n    \"value\": \"1\"\n  },\n  {\n    \"label\": \"Independent\",\n    \"value\": \"2\"\n  }\n]\n",
+  "topRow": 75,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "k17w82sgr3",
+  "widgetName": "ProcessLayerSelect"
+}

@@ -1,0 +1,58 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignWidget": "LEFT",
+  "animateLoading": false,
+  "bottomRow": 28,
+  "boxShadow": "none",
+  "defaultSwitchState": false,
+  "displayName": "Switch",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.a3115bc1c224776de2846985c8819f99.svg",
+  "isDeprecated": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": "{{\nimsapi_3_trGetWorkOrder.responseMeta.statusCode == '200 OK'  && imsapi_3_trGetWorkOrder.data.return_value !== 1 && imsapi_3_trGetWorkOrder.data.return_value !== -100 \n}}",
+  "key": "dq9icb2omq",
+  "label": "Filter for Layers",
+  "labelPosition": "Left",
+  "labelStyle": "BOLD",
+  "labelTextColor": "#003254",
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onChange": "{{js_5_filterlayer_json.filterSelection();}}",
+  "originalBottomRow": 26,
+  "originalTopRow": 22,
+  "parentColumnSpace": 15.59375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 10,
+  "searchTags": [
+    "boolean"
+  ],
+  "topRow": 24,
+  "type": "SWITCH_WIDGET",
+  "version": 1,
+  "widgetId": "75zwilrunq",
+  "widgetName": "FilterforLayerswitch"
+}
